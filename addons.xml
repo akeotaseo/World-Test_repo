@@ -1023,7 +1023,7 @@ Supported By PPV.LAND.
 	</extension>
 </addon>
 
-<addon id="resource.images.studios.white" name="Studio Icons - White" version="0.0.34~w" provider-name="Team Kodi">
+<addon id="resource.images.studios.white" name="Studio Icons - White _coloured 0.0.3" version="0.0.3" provider-name="Team Kodi">
 	<extension point="kodi.resource.images" compile="false" type="studios" />
 	<requires>
 		<import addon="kodi.resource" version="1.0.0"/>
